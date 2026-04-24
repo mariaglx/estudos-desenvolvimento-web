@@ -1,0 +1,161 @@
+.carrossel__titulo {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--laranja);
+    text-transform: uppercase;
+    text-align: center;
+    background-color: var(--branco);
+    padding: 1em 1em
+}
+
+.swiper-slide img {
+    width: 100%;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    display: none;
+}
+
+.swiper-pagination {
+    position: initial;
+    margin: .5em 0;
+}
+
+.card__descrição {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5em;
+}
+
+.card__botões {
+    display: flex;
+    justify-content: space-between;
+}
+
+.botões {
+    display: flex;
+}
+
+.card {
+    background-color: var(--branco);
+    border-radius:10px;
+    box-shadow: 0px 4px 4px rgba(0,0,0, 0.25);
+    padding: 1em;
+    margin: 1em;
+}
+
+.descrição__titulo {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--laranja);
+}
+
+.descrição__titulo-livro {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--azul);
+    margin: 0.5em 0;
+}
+
+.descrição__texto {
+    font-size: 14px;
+    margin-top: 0.5em;
+    display: flex;
+}
+
+.botões__item {
+    margin: 0 0.5em;
+}
+
+.botões__ancora {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--branco);
+    background-color: var(--laranja);
+    padding: 1em 2.2em;
+    text-decoration: none;
+}
+
+.descrição__imagem {
+    margin-left: 0.5em;
+    margin-bottom: 1em;
+}
+
+.descrição__estrela {
+    margin: 0.5em 0;
+}
+
+.descrição__autora {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--laranja);
+    margin-bottom: 0.5em;
+}
+
+.descrição__nome-autora {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--azul);
+    margin: 0.5em 0;
+}
+
+.botões__ancora:active {
+    background-color: #664913;
+}
+
+.botões__ancora:hover {
+    background-color: rgb(204, 159, 75);
+}
+
+@media screen and (min-width: 1024px) {
+    .carrossel__titulo {
+        font-size:26px;
+    }
+
+    .swiper-pagination {
+        margin: 2em 0 3em 0;
+    }
+
+    .swiper {
+        width: 50%;
+        cursor: grab;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        display: center;
+        top: 60%;
+        color: var(--azul)
+    }
+
+    .card {
+        width: 40%;
+        margin: 2em auto;
+    }
+}
+
+@media screen and (min-width: 1728px) {
+    .carrossel__container {
+        display: flex;
+        margin: 0 20vw 3em 20vw;
+        align-items: center;
+    }
+
+    .swiper-pagination {
+        margin: 1em 0;
+    
+    }
+
+    .swiper {
+        width: 50%;
+    }
+
+    .descrição__titulo {
+        font-size: 32px;
+    }
+
+    .descrição__texto {
+        font-size: 16px;
+    } 
+}
