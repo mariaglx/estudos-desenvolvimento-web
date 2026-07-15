@@ -1,0 +1,15 @@
+{
+    "name": "maria/curso-pdo",
+    "description": "Curso de introdução a PDO",
+    "autoload": {
+        "psr-4": {
+            "CursoPDO\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Maria Wirth"
+        }
+    ],
+    "require": {}
+}

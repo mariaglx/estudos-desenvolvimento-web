@@ -1,0 +1,5 @@
+{
+    "require": {
+        "maria.wirth/buscador-cursos": "^1.0"
+    }
+}
