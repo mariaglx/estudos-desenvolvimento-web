@@ -25,12 +25,12 @@ Exercícios e projetos menores dos meus estudos de PHP e front-end, junto com as
 
 ## Outros repositórios
 
-- AluraPlay: gerenciador de vídeos com MVC e PSRs (`aluraplay-mvc-php`)
-- Serenatto: CRUD de cardápio com relatório em PDF (`serenatto-crud-php`)
-- ContaBanco: simulador de conta bancária (`conta-banco-php`)
-- Insight Places: banco MySQL com procedures, funções e views (`insight-places-sql`)
-- Doguito: validação de formulário com JavaScript (`doguito-validacao-formulario`)
-- Meteora e Serenatto: landing pages com Bootstrap (`meteora-bootstrap` e `serenatto-landing-page`)
+- [AluraPlay](https://github.com/mariaglx/aluraplay-mvc): gerenciador de vídeos com MVC e PSRs
+- [Serenatto CRUD](https://github.com/mariaglx/serenatto-crud): CRUD de cardápio com relatório em PDF
+- [ContaBanco](https://github.com/mariaglx/conta-banco): simulador de conta bancária
+- [Insight Places](https://github.com/mariaglx/insight-places): banco MySQL com procedures, funções e views
+- [Doguito](https://github.com/mariaglx/doguito-validacao-formulario): validação de formulário com JavaScript
+- [Meteora](https://github.com/mariaglx/meteora) e [Serenatto](https://github.com/mariaglx/serenatto-landing-page): landing pages com Bootstrap
 
 ## Como rodar os projetos PHP
 
