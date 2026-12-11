@@ -2,7 +2,7 @@
 
 Exercícios e projetos menores dos meus estudos de PHP e front-end, junto com as anotações que fiz ao longo dos cursos. Os projetos maiores estão em repositórios próprios.
 
-> Projetos desenvolvidos durante os cursos da Alura.
+> Projetos desenvolvidos entre abril e julho de 2026, durante os cursos da Alura.
 
 ## PHP
 
